@@ -1,0 +1,26 @@
+const I18N = {
+  fr: {
+    title: "CYBERATTAQUE vs CYBERDÉFENSE",
+    chooseFaction: "Choisis ton camp",
+    attack: "Cyberattaque (Hackers)",
+    defense: "Cyberdéfense (Gentils)",
+    chooseBase: "Choisis ta base",
+    sewers: "Égouts (gratuit, +15% pannes)",
+    bunker: "Bunker ($10 000, besoin de ventilation)",
+    money: "Argent",
+    heat: "Chaleur",
+    cooling: "Refroidissement",
+    aiGauge: "Éveil IA",
+    blackmarket: "Marché Noir",
+    energyMarket: "Marché Énergie",
+    buy: "Acheter",
+    upgrade: "Améliorer",
+    level: "Niv.",
+    income: "Revenu/min",
+    success: "Réussite",
+    log: "Journal",
+    win_attack: "VICTOIRE CYBERATTAQUE : l'IA contrôle la ville !",
+    win_defense: "VICTOIRE CYBERDÉFENSE : tous les hackers sont en prison !",
+  },
+};
+const T = (k) => I18N.fr[k] || k;
