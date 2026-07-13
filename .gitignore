@@ -1,0 +1,27 @@
+# ==========================================================
+# .gitignore pour un projet UEFN (Unreal Editor for Fortnite)
+# On ne versionne PAS les fichiers générés/temporaires.
+# On garde le code Verse, la config et le contenu source.
+# ==========================================================
+
+# Dossiers générés par UEFN / Unreal
+Intermediate/
+Saved/
+DerivedDataCache/
+Build/
+Binaries/
+.vs/
+
+# Fichiers de build Verse compilés
+*.vmodule
+*.uplugin.tmp
+
+# Système d'exploitation
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Éditeurs
+.idea/
+*.swp
+*~
